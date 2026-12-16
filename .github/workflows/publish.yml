@@ -17,6 +17,7 @@ jobs:
     permissions:
       contents: read
       actions: write
+      id-token: write
 
     steps:
       - name: Harden the runner
@@ -66,5 +67,3 @@ jobs:
           else
             pnpm publish:latest
           fi
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN_PADDLE_JS_WRAPPER }}
