@@ -165,7 +165,7 @@ export interface CheckoutEventsData {
 }
 
 export interface CheckoutEventError {
-  name: CheckoutEventNames.CHECKOUT_ERROR | CheckoutEventNames.CHECKOUT_PAYMENT_ERROR;
+  name: CheckoutEventNames;
   type: string;
   code: string;
   detail: string;
